@@ -1,0 +1,39 @@
+{
+    "intents" : [
+        {
+            "tag" : "greeting",
+            "patterns" : ["hi", "hello", "hey"],
+            "responses" : ["Hello! Welcome to Guruskull ", "Hi there! How can I help you?"]
+        },
+        {
+            "tag": "fees",
+            "patterns": ["fees", "what is fee", "course fees", "tuition fees"],
+            "responses": ["Fees depend on class and subject. Please contact admin for details."]
+        },
+        {
+            "tag": "courses",
+            "patterns": ["courses", "subjects", "what do you teach"],
+            "responses": ["We offer Maths, Science, English, and Computer classes."]
+        },
+        {
+            "tag": "timing",
+            "patterns": ["timing", "class time", "schedule"],
+            "responses": ["Morning batch: 8 AM to 11 AM, Evening batch: 4 PM to 8 PM."]
+        },
+        {
+            "tag": "registration",
+            "patterns": ["register", "admission", "how to join"],
+            "responses": ["You can visit our office or contact admin to complete registration."]
+        },
+        {
+            "tag": "contact",
+            "patterns": ["contact", "phone number", "call"],
+            "responses": ["Contact us at +91-0123456789."]
+        },
+        {
+            "tag": "bye",
+            "patterns": ["bye", "goodbye"],
+            "responses": ["Goodbye 🙋‍♀️", "Have a great day!"]
+        }
+    ]
+}
